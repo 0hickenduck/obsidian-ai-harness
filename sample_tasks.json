@@ -1,0 +1,18 @@
+[
+  {
+    "content": "[2026-07-20 10:00] Review implementation plans with agent",
+    "description": "source: sample_tasks.json\npurpose: testing obsidian-ai-harness bulk import features\nexpected: task created with high priority and due date set",
+    "priority": 4,
+    "labels": ["AI_Generated"],
+    "subtasks": [
+      {
+        "content": "Verify GitHub repository links",
+        "priority": 3
+      },
+      {
+        "content": "Confirm character limits for application forms",
+        "priority": 2
+      }
+    ]
+  }
+]
